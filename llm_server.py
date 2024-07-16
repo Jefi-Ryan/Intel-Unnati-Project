@@ -1,5 +1,6 @@
 # openvino-rag-server.py
 
+import utils.session
 import os
 import time
 from dotenv import load_dotenv
